@@ -1,0 +1,11 @@
+Category,Exception,Severity,Detail,Impact
+Production,Giga Texas Cybertruck line delay,Critical,-4.8% vs plan,Units shortfall
+Production,Fremont part shortage Model S,Critical,72hr ETA,Line stoppage risk
+Production,Berlin ramp slower than forecast,Warning,-1.2%,Minor delay
+Production,Shanghai logistics backlog,Warning,+3 days,Delivery impact
+Production,Nevada Megapack on track,OK,+0.4%,No action needed
+Delivery,Pacific NW lane weather delay,Critical,+5 days,Customer impact
+Delivery,APAC port congestion,Critical,+8 days,High customer impact
+Delivery,Southeast US carrier capacity,Warning,+2 days,Monitor
+Delivery,Europe West customs clearance,Warning,+3 days,Monitor
+Delivery,Northeast US resolved,OK,Back on track,No action needed

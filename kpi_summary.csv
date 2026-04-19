@@ -1,0 +1,7 @@
+Metric,Value,Unit,vs_Plan,Direction
+Units Delivered YTD,386241,units,+8.2%,positive
+Production vs Forecast,97.4,pct,-2.6pts,negative
+Avg Delivery Days,18.3,days,-2.1 days,positive
+Supply Demand Balance,4.1,pct,+4.1%,positive
+On-Time Delivery Rate,91.2,pct,+1.8pts,positive
+Critical Exceptions,4,count,,negative
